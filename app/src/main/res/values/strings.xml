@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">wakacjeKartkowka</string>
+    <string-array name="miesiace">
+        <item>Lipiec</item>
+        <item>Sierpień</item>
+    </string-array>
+</resources>
